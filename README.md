@@ -1,5 +1,1 @@
-<div align="center">
-
-<img src="./card.svg" alt="ozu: i like coding. i build web apps, software and secure applications worldwide. Languages: Python, TypeScript, JavaScript, Rust, Go, MicroPython. Frameworks and tools: Next.js, React, Svelte, FastAPI, uv, Bun, Elysia, Flask." width="850">
-
-</div>
+<p><img src="./card/top.svg" alt="now coding: web apps and secure software" width="100%" align="top"><img src="./card/profile.svg" alt="ozu: i like coding" width="62.82%" align="top"><a href="https://github.com/55-x?tab=repositories"><img src="./card/code.svg" alt="repositories" width="3.76%" align="top"></a><a href="https://discord.com/users/416629233952096276"><img src="./card/discord.svg" alt="discord" width="3.76%" align="top"></a><a href="https://t.me/wsgozu"><img src="./card/telegram.svg" alt="telegram" width="3.76%" align="top"></a><a href="mailto:ozu@protocol.lat"><img src="./card/mail.svg" alt="email" width="3.76%" align="top"></a><img src="./card/end.svg" alt="" width="22.11%" align="top"><img src="./card/bottom.svg" alt="i build web apps, software and secure applications worldwide. Python, TypeScript, JavaScript, Rust, Go, MicroPython, Next.js, React, Svelte, FastAPI, uv, Bun, Elysia, Flask" width="100%" align="top"></p>
