@@ -2,19 +2,29 @@
 
 <img src="./header.svg" alt="55-x" width="600">
 
-**hey, i’m fish** · i like coding…
-
-<img alt="Google" src="https://img.shields.io/badge/@google-4285F4?style=flat-square&logo=google&logoColor=white">
-<img alt="London, UK" src="https://img.shields.io/badge/London,_UK-555555?style=flat-square">
-<br>
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-<img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white">
-<img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white">
+**hey, i’m ozu** · i build web apps, software and secure applications worldwide. 
 
 ---
-
-[**★ star**](https://github.com/55-x/star) — free-to-use streaming for movies & series
-
-[**><> fish**](https://github.com/55-x/fish) — one multipurpose bot for Discord & Telegram
-
+ 
+**languages**
+ 
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+<img alt="Rust" src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white">
+<img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
+<img alt="MicroPython" src="https://img.shields.io/badge/MicroPython-2B2728?style=flat-square&logo=micropython&logoColor=white">
+ 
+**frameworks & tools**
+ 
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+<img alt="Svelte" src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+<img alt="uv" src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white">
+<img alt="Bun" src="https://img.shields.io/badge/Bun-FBF0DF?style=flat-square&logo=bun&logoColor=black">
+<img alt="Elysia" src="https://img.shields.io/badge/Elysia-8B5CF6?style=flat-square">
+<img alt="Flask" src="https://img.shields.io/badge/Flask-3BABC3?style=flat-square&logo=flask&logoColor=white">
+ 
 </div>
+
