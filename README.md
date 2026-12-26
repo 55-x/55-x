@@ -2,6 +2,8 @@
 
 <img src="./header.svg" alt="55-x" width="600">
 
+<img src="./cat.svg" alt="grey kitten tossing its ears like boomerangs" width="300">
+
 **hey, i’m ozu** · i build web apps, software and secure applications worldwide. 
 
 ---
@@ -27,4 +29,3 @@
 <img alt="Flask" src="https://img.shields.io/badge/Flask-3BABC3?style=flat-square&logo=flask&logoColor=white">
  
 </div>
-
